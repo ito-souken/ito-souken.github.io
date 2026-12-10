@@ -324,6 +324,7 @@ img{display:block;max-width:100%}a{color:inherit}
 .pcard{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) auto;align-items:center;gap:20px 40px;padding:30px 4px;border-bottom:1px solid var(--line);text-decoration:none;color:inherit;transition:padding .5s cubic-bezier(.2,.7,.2,1),background .5s}
 .pcard:hover{padding-left:16px;padding-right:16px;background:#fff}
 .pcard .pn{font-size:clamp(19px,1.7vw,23px);font-weight:600;letter-spacing:.1em;line-height:1.5}.pcard .pn small{display:block;font-size:14px;font-weight:400;color:var(--mute);letter-spacing:.12em;margin-top:4px}
+.pcard .pav{float:left;width:56px;height:56px;border-radius:50%;object-fit:cover;margin:0 16px 0 0;border:1px solid var(--line)}
 .pcard .pd{font-size:14px;line-height:1.9;color:#3C3B38}.pcard .pl{color:var(--mute);font-size:13px}
 .pcard .ar{font-size:20px;transition:transform .5s}.pcard:hover .ar{transform:translateX(6px)}
 @media(max-width:720px){.pcard{grid-template-columns:minmax(0,1fr) auto}.pcard .pd{grid-column:1;grid-row:2}.pcard .ar{grid-row:1/3;grid-column:2}}
@@ -362,10 +363,15 @@ body{font-size:18px}
 </div>
 </div>
 <div class="wrap partners">
-<div class="ih"><span class="en" style="font-size:20px;color:var(--mute)">Partners</span><p>協力会社</p></div>
+<div class="ih"><span class="en" style="font-size:20px;color:var(--mute)">Partners</span><p>協力パートナー</p></div>
 <a class="pcard" href="https://yasuya22.github.io/yamane-website/" target="_blank" rel="noopener">
 <span class="pn">極東企画株式会社<small>山根健史事務所</small></span>
 <span class="pd">経営コンサルティング・M&amp;A支援<br><span class="pl">東京都渋谷区</span></span>
+<span class="ar" aria-hidden="true">→</span>
+</a>
+<a class="pcard" href="https://ysy-service.com/" target="_blank" rel="noopener">
+<span class="pn"><img class="pav" src="img/partner_ysy.jpg" alt="YSY総合サービス 代表のイラスト">YSY総合サービス<small>代表　伊藤 康也</small></span>
+<span class="pd">ホームページ制作・デザイン・SNS運用<br><span class="pl">東京都中野区</span></span>
 <span class="ar" aria-hidden="true">→</span>
 </a>
 </div>
